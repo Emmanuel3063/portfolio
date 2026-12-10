@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info</title>
+    <link rel="stylesheet" href="infostyle.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<h2>Countdown:</h2>
+<p id="countdown">0</p>
+
+
+
+<header class="navbar">
+    <div class="logo">M</div>
+
+    <button class="menu-btn" onclick="toggleMenu()">
+    ☰
+</button>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="manuel.html">Manuel</a>
+        <a href="aboutme.html">About me</a>
+        <a href="info.html">Info</a>
+        <button id="thema-knop">Wissel thema</button>
+        <div id="countdown"></div>
+    </nav>
+</header>
+
+<main>
+
+    <section class="info-main">
+
+        <div class="info-text">
+            <h1>Welkom op mijn portfolio!</h1>
+            <p>
+                Hallo! Mijn naam is Emmanuel. Op deze pagina vertel ik meer
+                over mijn projecten en wat ik kan.
+            </p>
+
+            <p>
+                Ik ben bezig met het leren van HTML en CSS. Met deze website
+                laat ik zien wat ik tijdens mijn opleiding heb geleerd.
+            </p>
+            <h2 id="begroeting"></h2>
+            <script>
+    let tijd = new Date().getHours();
+    let tekst = "";
+
+    if (tijd >= 6 && tijd < 12) {
+        tekst = "Goedemorgen!";
+    } else if (tijd >= 12 && tijd < 18) {
+        tekst = "Goedemiddag!";
+    } else {
+        tekst = "Goedenavond!"; 
+    }
+
+    document.getElementById("begroeting").innerHTML = tekst;
+</script>
+        </div>
+
+        <div class="info-image">
+            <img src="stylo.jpg" alt=".">
+        </div>
+
+    </section>
+
+    <section class="projects">
+
+        <div class="project-card">
+            <img src="nonmanuel.jpg" alt="">
+            <h2>Wie ik ben</h2>
+            <p>Een overzicht van wie ik ben.</p>
+            <a href="manuel.html">bekijk mijn vervolg pagina →</a>
+        </div>
+
+        <div class="project-card">
+            <img src="cs.jpg" alt="">
+            <h2>HTML & CSS</h2>
+            <p>Hier laat ik zien wat ik heb geleerd met HTML en CSS.</p>
+            <a href="project.html">bekijk mijn project</a>
+        </div>
+
+        <div class="project-card">
+            <img src="geslaagd.jpg" alt="">
+            <h2>Portfolio</h2>
+            <p>Dit portfolio is één van mijn projecten de dag dat ik geslaagd was op mavo 4</p>
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <h2>Contact</h2>
+
+    <form action="mailto:manuelsei13@gmail.com" method="post" enctype="text/plain">
+
+        <input type="text" name="naam" placeholder="Je naam" required>
+
+        <input type="email" name="email" placeholder="Je e-mailadres" required>
+
+        <textarea name="bericht" placeholder="Typ je bericht..." required></textarea>
+
+        <button type="submit">Versturen</button>
+
+    </form>
+
+    <p>Copyright © 2026 Emmanuel</p>
+    <div id="cookie-melding">
+        <p>Deze website gebruikt cookies.</p>
+        <button id="cookie-accepteren">Accepteren</button>
+    </div>
+</footer>
+<body>
+
+    <!-- Je header/navbar -->
+
+    <!-- Je website inhoud -->
+
+    <footer>
+        <!-- Je footer -->
+    </footer>
+
+    <script>
+    function toggleMenu() {
+        document.querySelector(".navbar").classList.toggle("active");
+    }
+    </script>
+
+</body>
+</body>
+</html>
